@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:myapp/paginas/login.dart';
+import 'package:myapp/paginas/home.dart';
 import 'package:myapp/paginas/categorias.dart';
 import 'package:myapp/paginas/faldas.dart';
 import 'package:myapp/paginas/detalle.dart';
@@ -13,10 +15,12 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Boutique Moon Sweet',
-      // Definición de las rutas para conectar los archivos
-      initialRoute: '/',
+      // El Login será la primera pantalla
+      initialRoute: '/login', 
       routes: {
-        '/': (context) => const Categorias(),
+        '/login': (context) => const Login(),
+        '/home': (context) => const Home(),
+        '/categorias': (context) => const Categorias(),
         '/faldas': (context) => const Faldas(),
         '/detalle': (context) => const Detalle(),
       },

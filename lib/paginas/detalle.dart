@@ -65,7 +65,7 @@ class _Detalle extends State<Detalle> {
                   ),
                   
                   const SizedBox(height: 25),
-                  const Text("Descripción (Sofia Ximena Vazquez Muñoz 6°J)", style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+                  const Text("Descripción (Sofia Ximena Vazquez Muñoz 6°J)", style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
                   const SizedBox(height: 8),
                   const Text(
                     "Un clasico que nunca falla. Para un look universitario y chic",

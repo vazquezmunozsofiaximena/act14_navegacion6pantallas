@@ -36,7 +36,7 @@ class Faldas extends StatelessWidget {
         children: [
           const Padding(
             padding: EdgeInsets.all(20.0),
-            child: Text("Faldas (Sofia Ximena Vazquez Muñoz 6°J)", style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold)),
+            child: Text("Faldas (Sofia Ximena Vazquez Muñoz 6°J)", style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold)),
           ),
           Expanded(
             child: GridView.builder(
